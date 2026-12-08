@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thales Felizardo Maia
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1077
+Data        : 07/12/2026
+Objetivo    : Converter expressões da notação infixa para a notação posfixa, usando pilha.
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 
 #define MAX 500
