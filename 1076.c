@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thales Felizardo Maia
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1076
+Data        : 07/12/2026
+Objetivo    : Calcular o número mínimo de passos para percorrer todas as arestas de um labirinto (grafo), usando DFS.
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 
 int mat[1001][1001];
