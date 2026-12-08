@@ -1,3 +1,15 @@
+
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thales Felizardo Maia
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1069
+Data        : 07/12/2026
+Objetivo    : Contar quantos diamantes (<>) é possível extrair de uma sequência com areia (.), usando pilha.
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 
 #define MAX 1001
