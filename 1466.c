@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thales Felizardo Maia
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1466
+Data        : 08/12/2026
+Objetivo    : Inserir valores em uma árvore binária de busca e imprimir os nós por nível (percurso em largura), usando fila.
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 #include <stdlib.h>
 
