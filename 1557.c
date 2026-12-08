@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thales Felizardo Maia
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1557
+Data        : 08/12/2026
+Objetivo    : Construir uma matriz quadrada de potências de 2 (alocada dinamicamente) e imprimir com os valores alinhados à direita.
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 #include <stdlib.h>
 
