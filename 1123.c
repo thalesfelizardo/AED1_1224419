@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thales Felizardo Maia
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1123
+Data        : 07/12/2026
+Objetivo    : Encontrar o menor custo de uma cidade até o fim da rota, respeitando as regras das estradas, usando Dijkstra.
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
+
 #include <stdio.h>
 
 #define INF 1000000000
