@@ -1,3 +1,14 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thales Felizardo Maia
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1110
+Data        : DD/MM/2026
+Objetivo    : Simular o descarte de cartas de um baralho (descartar a do topo e mover a seguinte para o fim), usando fila.
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
+
 #include <stdlib.h>
 #include <stdio.h>
 
