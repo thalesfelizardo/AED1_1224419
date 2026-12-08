@@ -1,3 +1,13 @@
+/* --------------------------------------------------------------------------
+Disciplina  : Algortimo e Estrutura de Dados 2026S1
+Nome        : Thales Felizardo Maia
+Linguagem   : C
+Problema    : https://judge.beecrowd.com/pt/problems/view/1200
+Data        : 07/12/2026
+Objetivo    : Operar uma árvore binária de busca de letras (inserir, pesquisar e imprimir os percursos).
+Dificuldade : 
+Uso de IA   : 
+-------------------------------------------------------------------------- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
